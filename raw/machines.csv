@@ -1,0 +1,51 @@
+machine_id,factory_id,machine_name,machine_type,installation_date,operational_status,machine_capacity_per_hour
+M0001,F001,Machine_001,CNC Machine,2020-06-14,Active,179
+M0002,F001,Machine_002,Injection Molding Machine,2018-04-19,Active,189
+M0003,F001,Machine_003,Welding Machine,2020-06-21,Inactive,200
+M0004,F001,Machine_004,Assembly Robot,2018-01-27,Active,158
+M0005,F001,Machine_005,Assembly Robot,2021-02-12,Active,105
+M0006,F001,Machine_006,Assembly Robot,2019-02-23,,147
+M0007,F001,Machine_007,CNC Machine,2022-01-10,Active,117
+M0008,F001,Machine_008,CNC Machine,2023-02-25,Active,146
+M0009,F001,Machine_009,CNC Machine,2024-03-11,Active,142
+M0010,F001,Machine_010,Injection Molding Machine,2020-02-27,Active,61
+M0011,F002,Machine_011,Hydraulic Press,2021-03-31,Active,109
+M0012,F002,Machine_012,CNC Machine,2022-04-06,Active,166
+M0013,F002,Machine_013,Assembly Robot,2019-10-29,Active,140
+M0014,F002,Machine_014,Hydraulic Press,2020-12-29,Active,93
+M0015,F002,Machine_015,Injection Molding Machine,2020-09-29,Active,168
+M0016,F002,Machine_016,Welding Machine,2021-01-10,Active,133
+M0017,F002,Machine_017,CNC Machine,2020-07-27,Active,130
+M0018,F002,Machine_018,Welding Machine,2021-01-01,Active,104
+M0019,F002,Machine_019,Injection Molding Machine,2021-07-12,Active,177
+M0020,F002,Machine_020,Welding Machine,2023-02-23,Active,117
+M0021,F003,Machine_021,Hydraulic Press,2020-10-07,Active,199
+M0022,F003,Machine_022,Welding Machine,2024-07-18,Inactive,142
+M0023,F003,Machine_023,Hydraulic Press,2019-07-21,Inactive,73
+M0024,F003,Machine_024,CNC Machine,2019-03-26,Active,90
+M0025,F003,Machine_025,Welding Machine,2024-09-08,Active,148
+M0026,F003,Machine_026,Welding Machine,2024-09-06,Inactive,185
+M0027,F003,Machine_027,Assembly Robot,2024-03-16,Active,79
+M0028,F003,Machine_028,Injection Molding Machine,2020-12-28,Active,78
+M0029,F003,Machine_029,Assembly Robot,2022-11-16,Active,166
+M0030,F003,Machine_030,CNC Machine,2020-12-14,Active,179
+M0031,F004,Machine_031,CNC Machine,2021-05-07,Active,89
+M0032,F004,Machine_032,Assembly Robot,2019-10-24,Active,132
+M0033,F004,Machine_033,Welding Machine,2018-03-21,Active,142
+M0034,F004,Machine_034,Assembly Robot,2020-09-07,Active,111
+M0035,F004,Machine_035,Injection Molding Machine,2018-11-19,Active,174
+M0036,F004,Machine_036,CNC Machine,2023-12-22,Active,82
+M0037,F004,Machine_037,Welding Machine,2024-03-01,Active,117
+M0038,F004,Machine_038,Injection Molding Machine,2024-10-20,Inactive,104
+M0039,F004,Machine_039,Injection Molding Machine,2020-04-03,Active,152
+M0040,F004,Machine_040,Assembly Robot,2022-11-30,Inactive,80
+M0041,F005,Machine_041,Hydraulic Press,2020-07-09,Active,136
+M0042,F005,Machine_042,CNC Machine,2024-08-06,Active,200
+M0043,F005,Machine_043,Hydraulic Press,2018-01-30,Active,65
+M0044,F005,Machine_044,Hydraulic Press,2018-10-04,Active,134
+M0045,F005,Machine_045,CNC Machine,2023-10-07,Active,121
+M0046,F005,Machine_046,Welding Machine,2020-05-27,Active,196
+M0047,F005,Machine_047,Injection Molding Machine,2023-04-21,Active,171
+M0048,F005,Machine_048,Welding Machine,2020-02-19,Active,74
+M0049,F005,Machine_049,Welding Machine,2021-12-22,Inactive,155
+M0050,F005,Machine_050,Welding Machine,2018-08-10,Active,65

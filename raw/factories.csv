@@ -1,0 +1,6 @@
+factory_id,factory_name,location,state,established_year,factory_type,capacity_per_day
+F001,Hyderabad Manufacturing Unit,Hyderabad,Telangana,2020,Automotive,3102
+F002,Pune Manufacturing Unit,Pune,Maharashtra,2014,Electronics,3914
+F003,Chennai Manufacturing Unit,Chennai,Tamil Nadu,2012,Automotive,5771
+F004,Bengaluru Manufacturing Unit,Bengaluru,Karnataka,2018,Automotive,5418
+F005,Ahmedabad Manufacturing Unit,Ahmedabad,Gujarat,2016,Automotive,3122
